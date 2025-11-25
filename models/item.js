@@ -8,5 +8,5 @@ const itemSchema = new mongoose.Schema({
     dateAdded: { type: Date, default: Date.now }
   
 })
-
+console.log("Using MongoDB route");
 module.exports = mongoose.model('Item', itemSchema);

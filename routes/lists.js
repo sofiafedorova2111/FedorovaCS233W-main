@@ -1,4 +1,4 @@
-const express = require('express');
+/*const express = require('express');
 const router = express.Router();
 const listOfItems = require('../data');
 
@@ -37,3 +37,4 @@ router.post('/', (req, res) => {
 });
 
 module.exports = router;
+console.log("Using array route");  */

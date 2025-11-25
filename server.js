@@ -22,7 +22,7 @@ app.use(express.static('public'));
 app.use(express.json());
 app.use(logger);
 
-app.use('/lists', require('./routes/lists'));
+//app.use('/lists', require('./routes/lists'));
 
 // ---------- BASIC ROUTES ----------
 
