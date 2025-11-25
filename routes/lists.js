@@ -1,16 +1,19 @@
-const express = require('express');
+/*const express = require('express');
 const router = express.Router();
 const listOfItems = require('../data');
+
 router.get('/', (req, res) => {
-    res.json(listOfItems);
-  });
-  
+  res.json(listOfItems);
+});
+
+<<<<<<< HEAD
 
 
+
+=======
 router.get('/:id', (req, res) => {
-  const itemId = parseInt(req.params.id); 
-
-
+  const itemId = parseInt(req.params.id);
+>>>>>>> mongo-setup
   const item = listOfItems.find(i => i.id === itemId);
 
   if (!item) {
@@ -19,7 +22,6 @@ router.get('/:id', (req, res) => {
 
   res.json(item);
 });
-
 
 router.post('/', (req, res) => {
   const { listItem, section, price, coupon } = req.body;
@@ -33,7 +35,7 @@ router.post('/', (req, res) => {
     itemName: listItem,
     section,
     price,
-    coupon: coupon || false
+    coupon: true || false
   };
 
   listOfItems.push(newItem);
@@ -41,3 +43,4 @@ router.post('/', (req, res) => {
 });
 
 module.exports = router;
+console.log("Using array route");  */

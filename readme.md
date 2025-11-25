@@ -2,16 +2,17 @@
 
 ## Name: Sofia Fedorova
 
-### Date: 10/20/2025
+### Date: 11/20/2025
  
-  *Description: Tests to check the middleware.* 
+  *Description: MongoDB.* 
   TESTS
- - Logger: Send a request and check the request.log file for any changes.
- - Error Handler: Put a test error to trigger the error response and see if it is reacting.
- - Sanitize: Sending HTML or script tags in the URL or body.
-MIDDLEWARE
- - Express.json() - reads JSON from te incoming requests.
- - Logger: logs all the requests.
- - SanitizePar: cleans up parameters of routes.
- - Route Handler - sends responses.
- - Error Handler: responds to errors.
+ - All the code works as previously tested.
+ - VAlidation tests are done.
+ - Handling of database errors.
+ - Adding and deleting anew item, after reloading it is still saved there.
+ - Stored in Collections on MongoDB
+
+
+ 
+
+
