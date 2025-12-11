@@ -2,15 +2,31 @@
 
 ## Name: Sofia Fedorova
 
-### Date: 11/20/2025
+### Date: 12/03/2025
  
-  *Description: MongoDB.* 
-  TESTS
- - All the code works as previously tested.
- - VAlidation tests are done.
+  *Description: Restful JSON API.* 
+  Features
+ - CRUD API.
+ - Input validation with express validator.
  - Handling of database errors.
- - Adding and deleting anew item, after reloading it is still saved there.
- - Stored in Collections on MongoDB
+ - Querystring for GET requests.
+ - Tested with Thunder CLient.
+
+ Testing:
+
+ GET:
+ - /api/list
+ - api/list/:id
+
+ POST:
+
+ - /api/list
+
+
+ DELTE:
+
+ - /api/list/:id
+
 
 
  

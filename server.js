@@ -13,6 +13,8 @@ const listOfItems = require('./data');
 require('./config/db');
 const Item = require('./models/item');
 
+const api = require('./routes/api');
+
 const AppName = 'WeBuy';
 const PORT = 3000;
 
@@ -22,9 +24,11 @@ app.use(express.static('public'));
 app.use(express.json());
 app.use(logger);
 
+app.use('/api', api);
+
 //app.use('/lists', require('./routes/lists'));
 
-// ---------- BASIC ROUTES ----------
+// Basic Routes
 
 app.get('/', (req, res) => {
   const dateNow = new Date();
@@ -43,7 +47,7 @@ app.get('/user/:name', sanitizePar, (req, res) => {
   res.send(`<h2>Hello, ${req.params.name}</h2>`);
 });
 
-// ---------- ARRAY-BASED ROUTES ----------
+// Arrays
 
 app.get('/list', (req, res) => {
   res.render('list', {
@@ -131,7 +135,7 @@ app.post("/deleteItem", (req, res) => {
   res.redirect("/list");
 });
 
-// ---------- ERROR HANDLING ----------
+// Error Handling
 
 app.use((theError, req, res, next) => {
   console.error("[ERROR] " + theError.message);
